@@ -27,7 +27,7 @@ public class Main {
 
         // Entering as a Guest
         WebElement guest = driver.findElement(By.xpath("//*[text()='Continue As Guest']"));
-        Thread.sleep(3000);
+        Thread.sleep(5000);
         guest.click();
 
         // Clicking on the homepage rail card to get to details page
@@ -113,6 +113,13 @@ public class Main {
         }
 
         // Test Case 3:
+        try {
+            Assert.assertEquals(hoverTextShare,"Share");
+            System.out.println("Test Case 3 Passed: Share button tooltip text matches the expected");
+        } catch (AssertionError e) {
+            System.out.println("Test Case 3 Failed: Share button tooltip text doesn't match the expected");
+        }
+
         try {
             Assert.assertEquals(hoverTextShare,"Share");
             System.out.println("Test Case 3 Passed: Share button tooltip text matches the expected");
