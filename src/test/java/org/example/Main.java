@@ -127,6 +127,13 @@ public class Main {
             System.out.println("Test Case 3 Failed: Share button tooltip text doesn't match the expected");
         }
 
+        try {
+            Assert.assertEquals(hoverTextAtw,"Add To Watchlist");
+            System.out.println("Test Case 2 Passed: Add to Watchlist tooltip text matches the expected");
+        } catch (AssertionError e) {
+            System.out.println("Test Case 2 Failed: Add to Watchlist tooltip text doesn't match the expected");
+        }
+
         driver.quit();
     }
 }
